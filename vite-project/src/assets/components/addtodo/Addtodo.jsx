@@ -1,7 +1,7 @@
 import React from "react"
 import { useState } from "react"
 import "./Addtodo.css"
-import Item from "../item/item"
+import Item from "../item/Item" // import Item from "./Item"
 
 
 
