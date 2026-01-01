@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.add-sec-wraper{
+   
+    display: flex;
+    flex-direction: column;
+}
+
+.input-wraper{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px;
+    box-shadow: 0 0 10px 4px rgb(226, 225, 225);
+    border-radius: 15px;
+    
+}
+
+.enter-task{
+    width: 77%;
+    height: 35px;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+.add-btn{
+    width: 20%;
+    height: 35px;
+    border-radius: 4px;
+    background-color: #34699A;
+    color: white;
+    border: none;
+
+}

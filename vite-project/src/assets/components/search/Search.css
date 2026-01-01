@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.search-sec-wraper{
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px;
+    box-shadow: 0 0 10px 4px rgb(226, 225, 225);
+}
+
+.search{
+    width: 77%;
+    height: 35px;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+.search-btn{
+    width: 20%;
+    height: 35px;
+    color: white;
+    background-color: #34699A;
+    border-radius: 4px;
+    font-size: 20px;
+    border: none;
+}
